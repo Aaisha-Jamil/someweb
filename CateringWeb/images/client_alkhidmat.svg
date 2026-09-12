@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 80" width="340" height="80">
+    <g transform="translate(10, 10)">
+        <circle cx="30" cy="30" r="28" fill="#0B4A34" stroke="#D4AF37" stroke-width="2"/>
+        <path d="M 18 28 C 18 42, 42 42, 42 28 C 33 37, 27 37, 18 28 Z" fill="#D4AF37"/>
+        <path d="M 24 18 A 9 9 0 0 0 36 24 A 10 10 0 0 1 24 18 Z" fill="#FFFFFF"/>
+    </g>
+    <!-- Bold High Clarity Text -->
+    <text x="85" y="38" font-family="'Cinzel', 'Plus Jakarta Sans', Arial, sans-serif" font-size="21" font-weight="900" fill="#0B4A34" letter-spacing="1">AL-KHIDMAT</text>
+    <text x="85" y="58" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#5A6A60" letter-spacing="1.5">FOUNDATION PAKISTAN</text>
+</svg>

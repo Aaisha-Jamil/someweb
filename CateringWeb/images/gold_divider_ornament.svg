@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 24" width="100%" height="24" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.1"/>
+      <stop offset="20%" stop-color="#D4AF37" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#FACC15"/>
+      <stop offset="80%" stop-color="#D4AF37" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Horizontal Line -->
+  <path d="M 0 12 L 235 12" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Right Horizontal Line -->
+  <path d="M 365 12 L 600 12" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Central Ornamental Motif (Matching Royal Desi Leaf & Flower Pattern) -->
+  <g transform="translate(300, 12)">
+    <!-- Center Main Sunburst Flower -->
+    <circle cx="0" cy="0" r="4" fill="#FACC15"/>
+    <path d="M 0 -9 L 1.5 -4.5 L 0 -2 L -1.5 -4.5 Z" fill="#FACC15"/>
+    <path d="M 0 9 L 1.5 4.5 L 0 2 L -1.5 4.5 Z" fill="#FACC15"/>
+    <path d="M -9 0 L -4.5 1.5 L -2 0 L -4.5 -1.5 Z" fill="#FACC15"/>
+    <path d="M 9 0 L 4.5 1.5 L 2 0 L 4.5 -1.5 Z" fill="#FACC15"/>
+    <path d="M -6 -6 L -3.2 -2 L -2 -3.2 Z" fill="#D4AF37"/>
+    <path d="M 6 -6 L 3.2 -2 L 2 -3.2 Z" fill="#D4AF37"/>
+    <path d="M -6 6 L -3.2 2 L -2 3.2 Z" fill="#D4AF37"/>
+    <path d="M 6 6 L 3.2 2 L 2 3.2 Z" fill="#D4AF37"/>
+    
+    <!-- Left Flanking Flower 1 -->
+    <g transform="translate(-18, 0)">
+      <circle cx="0" cy="0" r="3" fill="#D4AF37"/>
+      <path d="M 0 -6 L 1.2 -3 L 0 -1 L -1.2 -3 Z" fill="#D4AF37"/>
+      <path d="M 0 6 L 1.2 3 L 0 1 L -1.2 3 Z" fill="#D4AF37"/>
+      <path d="M -6 0 L -3 1.2 L -1 0 L -3 -1.2 Z" fill="#D4AF37"/>
+      <path d="M 6 0 L 3 1.2 L 1 0 L 3 -1.2 Z" fill="#D4AF37"/>
+    </g>
+
+    <!-- Right Flanking Flower 1 -->
+    <g transform="translate(18, 0)">
+      <circle cx="0" cy="0" r="3" fill="#D4AF37"/>
+      <path d="M 0 -6 L 1.2 -3 L 0 -1 L -1.2 -3 Z" fill="#D4AF37"/>
+      <path d="M 0 6 L 1.2 3 L 0 1 L -1.2 3 Z" fill="#D4AF37"/>
+      <path d="M -6 0 L -3 1.2 L -1 0 L -3 -1.2 Z" fill="#D4AF37"/>
+      <path d="M 6 0 L 3 1.2 L 1 0 L 3 -1.2 Z" fill="#D4AF37"/>
+    </g>
+
+    <!-- Left Flanking Flower 2 (Smaller) -->
+    <g transform="translate(-32, 0)">
+      <circle cx="0" cy="0" r="2" fill="#FACC15"/>
+      <path d="M 0 -4 L 1 -2 L 0 -0.8 L -1 -2 Z" fill="#FACC15"/>
+      <path d="M 0 4 L 1 2 L 0 0.8 L -1 2 Z" fill="#FACC15"/>
+      <path d="M -4 0 L -2 1 L -0.8 0 L -2 -1 Z" fill="#FACC15"/>
+      <path d="M 4 0 L 2 1 L 0.8 0 L 2 -1 Z" fill="#FACC15"/>
+    </g>
+
+    <!-- Right Flanking Flower 2 (Smaller) -->
+    <g transform="translate(32, 0)">
+      <circle cx="0" cy="0" r="2" fill="#FACC15"/>
+      <path d="M 0 -4 L 1 -2 L 0 -0.8 L -1 -2 Z" fill="#FACC15"/>
+      <path d="M 0 4 L 1 2 L 0 0.8 L -1 2 Z" fill="#FACC15"/>
+      <path d="M -4 0 L -2 1 L -0.8 0 L -2 -1 Z" fill="#FACC15"/>
+      <path d="M 4 0 L 2 1 L 0.8 0 L 2 -1 Z" fill="#FACC15"/>
+    </g>
+
+    <!-- Outer Leaf Flourishes -->
+    <!-- Left Leaf Motif -->
+    <path d="M -42 0 C -48 -7, -56 -3, -60 0 C -56 3, -48 7, -42 0 Z" fill="#D4AF37"/>
+    <path d="M -45 0 C -49 -4, -53 -1, -56 0 C -53 1, -49 4, -45 0 Z" fill="#FACC15"/>
+
+    <!-- Right Leaf Motif -->
+    <path d="M 42 0 C 48 -7, 56 -3, 60 0 C 56 3, 48 7, 42 0 Z" fill="#D4AF37"/>
+    <path d="M 45 0 C 49 -4, 53 -1, 56 0 C 53 1, 49 4, 45 0 Z" fill="#FACC15"/>
+  </g>
+</svg>

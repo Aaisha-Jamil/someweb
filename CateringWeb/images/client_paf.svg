@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+    <g transform="translate(10, 10)">
+        <!-- PAF Air Force Seal -->
+        <circle cx="30" cy="30" r="28" fill="#062E20" stroke="#D4AF37" stroke-width="2"/>
+        <path d="M 12 30 C 20 18, 27 18, 30 38 C 33 18, 40 18, 48 30 C 40 33, 33 40, 30 48 C 27 40, 20 33, 12 30 Z" fill="#D4AF37"/>
+        <polygon points="30,14 32,20 38,20 33,24 35,30 30,26 25,30 27,24 22,20 28,20" fill="#FFFFFF"/>
+    </g>
+    <!-- Bold High Clarity Text -->
+    <text x="85" y="38" font-family="'Cinzel', 'Plus Jakarta Sans', Arial, sans-serif" font-size="23" font-weight="900" fill="#0B4A34" letter-spacing="1">PAF-KIET</text>
+    <text x="85" y="58" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#5A6A60" letter-spacing="1.5">PAF UNIVERSITY</text>
+</svg>

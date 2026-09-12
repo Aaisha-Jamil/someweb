@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends Catering - Good Food. Great Taste. Happy Moments.</title>
+    <meta name="description" content="Professional catering service in Karachi for weddings, corporate events, family celebrations, and private functions. Fresh food, authentic taste, hygienic preparation.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <div class="brand-mobile">
+            <div class="logo-badge-sm">
+                <img src="images/exact_pdf_logo.png" alt="Logo" class="mobile-logo-img">
+            </div>
+            <div class="brand-text-sm">
+                <h2><span class="brand-cursive-sm">Friends</span> CATERING</h2>
+                <span>Good Food • Great Taste</span>
+            </div>
+        </div>
+        <button id="mobileNavToggle" class="nav-toggle-btn" aria-label="Toggle Navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <div class="app-layout">
+        <!-- Sidebar Navigation Panel -->
+        <aside class="sidebar-panel" id="sidebarPanel">
+            <div class="sidebar-header">
+                <!-- PDF Exact Chef Logo -->
+                <div class="logo-emblem">
+                    <img src="images/exact_pdf_logo.png" alt="Friends Catering Exact PDF Logo" class="exact-pdf-logo-img">
+                </div>
+                <h1 class="brand-title"><span class="brand-cursive">Friends</span> <span class="brand-serif">CATERING</span></h1>
+                <p class="brand-tagline">Good Food • Great Taste • Happy Moments</p>
+                <div class="gold-divider"></div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#home" class="nav-link active" id="nav-home">
+                    <i class="fa-solid fa-house"></i> <span>Home</span>
+                </a>
+                <a href="#menu" class="nav-link" id="nav-menu">
+                    <i class="fa-solid fa-utensils"></i> <span>Menu</span>
+                </a>
+                <a href="#services" class="nav-link" id="nav-services">
+                    <i class="fa-solid fa-bell-concierge"></i> <span>Services</span>
+                </a>
+                <a href="#contact" class="nav-link" id="nav-contact">
+                    <i class="fa-solid fa-paper-plane"></i> <span>Contact Us</span>
+                </a>
+                <a href="#about" class="nav-link" id="nav-about">
+                    <i class="fa-solid fa-building-flag"></i> <span>About Us</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-cta">
+                <button class="btn-whatsapp-side" id="quickWhatsappBtn">
+                    <i class="fa-brands fa-whatsapp"></i> Quick WhatsApp
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Middle Scrollable Panel -->
+        <main class="main-content-panel">
+
+            <!-- SECTION 1: HERO / LANDING (FITS 1 SCREEN) -->
+            <section id="home" class="hero-section">
+                <div class="hero-backdrop-glow"></div>
+                <div class="hero-card">
+                    <h1 class="hero-headline">Good Food.<br><span class="text-gold">Great Taste.</span><br>Happy Moments.</h1>
+                    <p class="hero-subtext" id="heroSubtext">
+                        Friends Catering is a professional catering service in Karachi dedicated to fresh food, authentic taste, hygienic preparation, and reliable service for weddings, corporate functions, family celebrations, and private events.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#menu" class="btn-secondary-emerald">
+                            <i class="fa-solid fa-book-open"></i> Browse Menu Catalog
+                        </a>
+                        <a href="#contact" class="btn-secondary-emerald">
+                            <i class="fa-brands fa-whatsapp"></i> Request Event Quotation
+                        </a>
+                    </div>
+
+                    <!-- Trust Stats Bar -->
+                    <div class="trust-stats-grid">
+                        <div class="stat-card">
+                            <i class="fa-solid fa-leaf"></i>
+                            <h4 id="trust-1-title">Fresh Ingredients</h4>
+                            <p id="trust-1-sub">Quality ingredients & fresh preparation</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fa-solid fa-pump-soap"></i>
+                            <h4 id="trust-2-title">Hygienic Standards</h4>
+                            <p id="trust-2-sub">Clean, organized & sanitized kitchen</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fa-solid fa-user-tie"></i>
+                            <h4 id="trust-3-title">Professional Team</h4>
+                            <p id="trust-3-sub">Experienced staff for smooth execution</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fa-solid fa-clock"></i>
+                            <h4 id="trust-4-title">On-Time Delivery</h4>
+                            <p id="trust-4-sub">Punctual buffet setup & service</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: INTERACTIVE MENU -->
+            <section id="menu" class="menu-section">
+                <div class="section-header-center">
+                    <h2 class="section-title">Our Menu</h2>
+                </div>
+
+                <!-- Menu Controls Bar (Single Line, No Outer Box) -->
+                <div class="menu-controls-wrapper">
+                    <!-- Category Tabs -->
+                    <div class="category-tabs-container" id="categoryTabs">
+                        <button class="cat-tab active" data-category="all">
+                            <i class="fa-solid fa-border-all"></i> All Items
+                        </button>
+                        <button class="cat-tab" data-category="starters">
+                            <i class="fa-solid fa-bowl-food"></i> Starters
+                        </button>
+                        <button class="cat-tab" data-category="main">
+                            <i class="fa-solid fa-fire-burner"></i> Main Course
+                        </button>
+                        <button class="cat-tab" data-category="bbq">
+                            <i class="fa-solid fa-fire"></i> BBQ & Grill
+                        </button>
+                        <button class="cat-tab" data-category="chinese">
+                            <i class="fa-solid fa-bowl-rice"></i> Chinese & Continental
+                        </button>
+                        <button class="cat-tab" data-category="desserts">
+                            <i class="fa-solid fa-ice-cream"></i> Desserts & Drinks
+                        </button>
+                    </div>
+
+                    <!-- Dietary Filter Toggle (Directly Beside Desserts & Drinks on Same Line) -->
+                    <div class="dietary-filter-box">
+                        <label for="dietarySelect"><i class="fa-solid fa-filter"></i> Filter:</label>
+                        <select id="dietarySelect" class="dietary-select">
+                            <option value="all">All Dishes (Veg & Non-Veg)</option>
+                            <option value="veg">Vegetarian Only</option>
+                            <option value="nonveg">Non-Veg & BBQ Specials</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Selected Items Tray (Floating Bar) -->
+                <div id="selectedTray" class="selected-items-tray hidden">
+                    <div class="tray-info">
+                        <i class="fa-solid fa-concierge-bell"></i>
+                        <span><strong id="trayCount">0</strong> dish(es) selected for your WhatsApp Inquiry</span>
+                    </div>
+                    <div class="tray-actions">
+                        <button id="clearTrayBtn" class="btn-tray-clear">Clear</button>
+                        <a href="#contact" class="btn-tray-go">Attach to Quote <i class="fa-solid fa-arrow-down"></i></a>
+                    </div>
+                </div>
+
+                <!-- Menu Grid Container (4 Cards Per Row) -->
+                <div class="menu-grid" id="menuGrid">
+                    <!-- Dynamic Dish Cards injected via JS -->
+                </div>
+            </section>
+
+            <!-- SECTION 3: CATERING SERVICES (SOLID GREEN BACKGROUND WITHOUT PRINT) -->
+            <section id="services" class="services-section">
+                <div class="section-header-center">
+                    <h2 class="section-title text-light">Our Catering Services</h2>
+                    <p class="section-subtext text-light-muted" id="servicesSubtext">From intimate family gatherings to grand wedding receptions and industrial meal plans.</p>
+                </div>
+
+                <!-- Interactive Services Grid -->
+                <div class="services-grid" id="servicesGrid">
+                    <!-- Dynamic Services injected via JS -->
+                </div>
+            </section>
+
+            <!-- SECTION 4: CONTACT & WHATSAPP QUOTE FORM -->
+            <section id="contact" class="contact-section">
+                <div class="section-header-center">
+                    <h2 class="section-title">Request Event Quotation</h2>
+                    <p class="section-subtext">Fill out your event details below. Clicking 'Send via WhatsApp' will launch a formatted request directly to our catering team.</p>
+                </div>
+
+                <div class="contact-card-container">
+                    <form id="whatsappForm" class="whatsapp-form">
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label for="custName"><i class="fa-solid fa-user"></i> Full Name *</label>
+                                <input type="text" id="custName" placeholder="e.g. Muhammad Ali" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="custPhone"><i class="fa-solid fa-phone"></i> Phone / WhatsApp Number *</label>
+                                <input type="tel" id="custPhone" placeholder="e.g. 0300 1234567" required>
+                            </div>
+                        </div>
+
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label for="custAddress"><i class="fa-solid fa-location-dot"></i> Venue Address / City *</label>
+                                <input type="text" id="custAddress" placeholder="e.g. Shahra-e-Faisal / Gulshan, Karachi" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="eventType"><i class="fa-solid fa-calendar-star"></i> Event Type *</label>
+                                <select id="eventType" required>
+                                    <option value="Wedding / Reception">Wedding / Reception</option>
+                                    <option value="Corporate Function">Corporate Function</option>
+                                    <option value="Birthday Party">Birthday Party</option>
+                                    <option value="Engagement Ceremony">Engagement Ceremony</option>
+                                    <option value="Family Gathering">Family Gathering</option>
+                                    <option value="Outdoor Event">Outdoor Lawn Catering</option>
+                                    <option value="Industrial / Cafeteria">Industrial / Cafeteria Catering</option>
+                                    <option value="Private Dinner">Private Dinner</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label for="guestCount"><i class="fa-solid fa-user-group"></i> Approximate Guest Count *</label>
+                                <input type="number" id="guestCount" placeholder="e.g. 200" min="10" max="10000" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="eventDate"><i class="fa-solid fa-clock"></i> Target Event Date (Optional)</label>
+                                <input type="date" id="eventDate">
+                            </div>
+                        </div>
+
+                        <!-- Selected Dishes Display Area -->
+                        <div class="form-group">
+                            <label><i class="fa-solid fa-utensils"></i> Selected Menu Items for Quote</label>
+                            <div id="attachedDishesBox" class="attached-dishes-box">
+                                <span class="placeholder-text">
+                                    <i class="fa-solid fa-info-circle"></i> No dishes selected yet. 
+                                    <a href="#menu" class="btn-browse-menu-inline"><i class="fa-solid fa-book-open"></i> Browse Menu Catalog</a>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Dedicated Special Box -->
+                        <div class="form-group">
+                            <label for="custNotes"><i class="fa-solid fa-comment-dots"></i> Special Requirements & Additional Notes</label>
+                            <textarea id="custNotes" rows="4" placeholder="Write any specific preferences, live stall requests, dietary restrictions, or budget targets..."></textarea>
+                        </div>
+
+                        <div class="form-submit-container">
+                            <button type="submit" class="btn-send-whatsapp" id="sendWhatsappBtn">
+                                <i class="fa-brands fa-whatsapp"></i> Send Quotation Request on WhatsApp
+                            </button>
+                            <p class="submit-note"><i class="fa-solid fa-shield-halved"></i> Your message will be formatted and opened directly in your WhatsApp app.</p>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <!-- SECTION 5: ABOUT US, TEAM, CLIENTS & LOCATION -->
+            <section id="about" class="about-section">
+                <div class="section-header-center">
+                    <h2 class="section-title">About Friends Catering</h2>
+                </div>
+
+                <!-- Company Narrative -->
+                <div class="about-narrative-card">
+                    <div class="narrative-content">
+                        <h3>Authentic Taste & Professional Service</h3>
+                        <p id="aboutCopyText">
+                            Friends Catering is a premier professional catering service dedicated to providing fresh food, authentic local taste, hygienic preparation, and reliable event execution. We provide customized catering solutions for weddings, corporate functions, family celebrations, private dinners, industrial workplaces, and institutional dining halls across Karachi.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 8 Core Commitment Badges Grid -->
+                <div class="commitments-header">
+                    <h3>Why Choose Friends Catering?</h3>
+                </div>
+                <div class="commitments-grid" id="commitmentsGrid">
+                    <div class="commit-tile">
+                        <h4>Fresh & Quality Ingredients</h4>
+                        <p>Quality ingredients and fresh daily food preparation.</p>
+                    </div>
+                    <div class="commit-tile">
+                        <h4>Hygienic Preparation</h4>
+                        <p>Clean, organized food handling and sanitized kitchen standards.</p>
+                    </div>
+                    <div class="commit-tile">
+                        <h4>Professional Staff</h4>
+                        <p>Courteous uniform management team for smooth event service.</p>
+                    </div>
+                    <div class="commit-tile">
+                        <h4>Customized Menus</h4>
+                        <p>Flexible menus tailored to your event theme and guest count.</p>
+                    </div>
+                    <div class="commit-tile">
+                        <h4>Attractive Presentation</h4>
+                        <p>Elegant buffet setups, chafing dish arrangements, and live counters.</p>
+                    </div>
+                    <div class="commit-tile">
+                        <h4>On-Time Execution</h4>
+                        <p>Dependable coordination, punctual arrival, and seamless service.</p>
+                    </div>
+                    <div class="commit-tile">
+                        <h4>Competitive Pricing</h4>
+                        <p>Flexible pricing structures tailored to your budget constraints.</p>
+                    </div>
+                    <div class="commit-tile">
+                        <h4>Customer Satisfaction</h4>
+                        <p>Our commitment is creating memorable dining moments for every client.</p>
+                    </div>
+                </div>
+
+                <!-- Client Organizations Grid -->
+                <div class="clients-header">
+                    <h3>Our Valuable Corporate & Institutional Clients</h3>
+                </div>
+                <div class="clients-grid" id="clientsGrid">
+                    <div class="client-badge"><img src="images/client_stevta.svg" alt="STEVTA Logo" class="client-logo-img"></div>
+                    <div class="client-badge"><img src="images/client_fast.svg" alt="FAST NUCES Logo" class="client-logo-img"></div>
+                    <div class="client-badge"><img src="images/client_paf.svg" alt="PAF University Logo" class="client-logo-img"></div>
+                    <div class="client-badge"><img src="images/client_alkhidmat.svg" alt="Al-Khidmat Foundation Logo" class="client-logo-img"></div>
+                </div>
+
+                <!-- Leadership Team -->
+                <div class="team-header">
+                    <h3>Leadership & Management Team</h3>
+                </div>
+                <div class="team-grid" id="teamGrid">
+                    <div class="team-card">
+                        <div class="team-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                        <h4 class="team-name">Hashim Abdali</h4>
+                        <span class="team-role">CEO</span>
+                        <a href="tel:+923333141714" class="team-phone"><i class="fa-solid fa-phone"></i> +92 333 3141714</a>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar"><i class="fa-solid fa-user-gear"></i></div>
+                        <h4 class="team-name">Ateeq Shafqat</h4>
+                        <span class="team-role">Manager</span>
+                        <a href="tel:+923152198592" class="team-phone"><i class="fa-solid fa-phone"></i> +92 315 2198592</a>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar"><i class="fa-solid fa-user-gear"></i></div>
+                        <h4 class="team-name">Hamid Raza</h4>
+                        <span class="team-role">Manager</span>
+                        <a href="tel:+923152229102" class="team-phone"><i class="fa-solid fa-phone"></i> +92 315 2229102</a>
+                    </div>
+                </div>
+
+                <!-- Location & Google Map Embed -->
+                <div class="location-card">
+                    <div class="location-info">
+                        <h3>Visit Our Office & Central Kitchen</h3>
+                        <p class="loc-address" id="locAddressText">
+                            <i class="fa-solid fa-location-pin"></i> A-240 Fine House, Shahra-e-Faisal, Near Kawish Crown Plaza, Karachi.
+                        </p>
+                        <p class="loc-email" id="locEmailText">
+                            <i class="fa-solid fa-envelope"></i> hamid102raza7575@gmail.com
+                        </p>
+                    </div>
+                    <div class="map-embed-wrapper">
+                        <iframe 
+                            title="Friends Catering Location Map" 
+                            src="https://maps.google.com/maps?q=Fine%20House%20Kawish%20Crown%20Plaza%20Shahrah-e-Faisal%20Karachi&t=&z=16&ie=UTF8&iwloc=B&output=embed" 
+                            width="100%" 
+                            height="320" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="app-footer">
+                <div class="footer-content">
+                    <p>© 2026 Friends Catering. All Rights Reserved. Professional Catering Solutions in Karachi.</p>
+                    <div class="footer-links">
+                        <a href="#home">Home</a> • 
+                        <a href="#menu">Menu</a> • 
+                        <a href="#services">Services</a> • 
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- OWNER ADMIN PIN MODAL -->
+    <div id="pinModal" class="modal-overlay hidden">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-lock"></i> Owner Admin Verification</h3>
+                <button id="closePinModal" class="btn-modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Enter 4-digit passcode to unlock the Business Owner Management Panel:</p>
+                <form id="pinForm">
+                    <div class="pin-input-group">
+                        <input type="password" id="pinInput" placeholder="••••" maxlength="4" required autofocus autocomplete="off">
+                    </div>
+                    <div id="pinError" class="pin-error hidden">Incorrect PIN. Please try again.</div>
+                    <button type="submit" class="btn-primary-gold w-100">Unlock Admin Panel</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- OWNER ADMIN MANAGEMENT DRAWER / MODAL -->
+    <div id="adminDrawer" class="modal-overlay hidden">
+        <div class="modal-card admin-modal-card">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-sliders"></i> Business Owner Admin Control Panel</h3>
+                <button id="closeAdminDrawer" class="btn-modal-close">&times;</button>
+            </div>
+            <div class="admin-tabs">
+                <button class="admin-tab active" data-tab="tab-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp & Contact</button>
+                <button class="admin-tab" data-tab="tab-dishes"><i class="fa-solid fa-utensils"></i> Dish Manager</button>
+                <button class="admin-tab" data-tab="tab-services"><i class="fa-solid fa-bell-concierge"></i> Services & About</button>
+            </div>
+            <div class="admin-body">
+
+                <!-- TAB 1: WHATSAPP & CONTACT SETTINGS -->
+                <div id="tab-whatsapp" class="admin-tab-content active">
+                    <h4>Target WhatsApp Phone Number</h4>
+                    <p class="admin-hint">Customer quotation requests will be directed to this number on WhatsApp.</p>
+                    <div class="form-group">
+                        <label for="adminWaPhone">Target WhatsApp Number (With Country Code)</label>
+                        <input type="text" id="adminWaPhone" placeholder="+923198399557">
+                    </div>
+                    <div class="form-group">
+                        <label for="adminEmail">Business Contact Email</label>
+                        <input type="email" id="adminEmail" placeholder="hamid102raza7575@gmail.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="adminAddress">Physical Address</label>
+                        <input type="text" id="adminAddress" placeholder="A-240 Fine House, Shahra-e-Faisal...">
+                    </div>
+                </div>
+
+                <!-- TAB 2: DISH MANAGER -->
+                <div id="tab-dishes" class="admin-tab-content">
+                    <div class="dish-manager-header">
+                        <h4>Add / Edit Menu Items</h4>
+                        <button id="addNewDishBtn" class="btn-gold-sm"><i class="fa-solid fa-plus"></i> Add New Dish</button>
+                    </div>
+
+                    <!-- Add/Edit Dish Form Box (Hidden by default) -->
+                    <div id="dishFormBox" class="dish-form-box hidden">
+                        <h5 id="dishFormTitle">Add New Dish</h5>
+                        <form id="dishEditForm">
+                            <input type="hidden" id="editDishId">
+                            <div class="form-grid-2">
+                                <div class="form-group">
+                                    <label for="dishName">Dish Name *</label>
+                                    <input type="text" id="dishName" required placeholder="e.g. Chicken Reshmi Handi">
+                                </div>
+                                <div class="form-group">
+                                    <label for="dishCategory">Category *</label>
+                                    <select id="dishCategory" required>
+                                        <option value="starters">Starters</option>
+                                        <option value="main">Main Course</option>
+                                        <option value="bbq">BBQ & Grill</option>
+                                        <option value="chinese">Chinese & Continental</option>
+                                        <option value="desserts">Desserts & Beverages</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-grid-2">
+                                <div class="form-group">
+                                    <label for="dishVegStatus">Dietary Type *</label>
+                                    <select id="dishVegStatus" required>
+                                        <option value="nonveg">Non-Veg / BBQ</option>
+                                        <option value="veg">Vegetarian</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="dishImage"><i class="fa-solid fa-image"></i> Dish Image (Browse File or Enter URL)</label>
+                                    <div class="file-upload-group">
+                                        <input type="text" id="dishImage" placeholder="Image URL / Path or browse file..." style="flex:1;">
+                                        <label for="dishFileInput" class="btn-gold-sm btn-browse-label">
+                                            <i class="fa-solid fa-folder-open"></i> Browse File
+                                        </label>
+                                        <input type="file" id="dishFileInput" accept="image/*" style="display:none;">
+                                    </div>
+                                    <div id="dishImagePreviewBox" class="image-upload-preview hidden">
+                                        <img id="dishImagePreviewImg" src="" alt="Dish Image Preview">
+                                        <button type="button" id="removeDishImgBtn" class="btn-icon-del" title="Remove Image"><i class="fa-solid fa-trash"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="dishDesc">Appetizing Description *</label>
+                                <textarea id="dishDesc" rows="2" required placeholder="Describe ingredients, cooking style, or flavor profile..."></textarea>
+                            </div>
+                            <div class="dish-form-actions">
+                                <button type="submit" class="btn-gold-sm">Save Dish</button>
+                                <button type="button" id="cancelDishBtn" class="btn-admin-cancel">Cancel</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="admin-dish-list" id="adminDishList">
+                        <!-- Rendered list of dishes with edit/delete buttons -->
+                    </div>
+                </div>
+
+                <!-- TAB 3: SERVICES & ABOUT -->
+                <div id="tab-services" class="admin-tab-content">
+                    <h4>Edit About Us Narrative</h4>
+                    <div class="form-group">
+                        <textarea id="adminAboutCopy" rows="4"></textarea>
+                    </div>
+                    <div class="clients-manager-header">
+                        <h4><i class="fa-solid fa-building"></i> Corporate & Institutional Clients</h4>
+                        <button type="button" id="addNewClientBtn" class="btn-gold-sm"><i class="fa-solid fa-plus"></i> Add New Client</button>
+                    </div>
+                    <p class="admin-hint">Add or edit clients. Each row represents a client shown on the website.</p>
+                    <div id="adminClientsList" class="admin-clients-list">
+                        <!-- Rendered rows of client items -->
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="admin-footer">
+                <button id="saveAdminConfigBtn" class="btn-primary-gold w-100"><i class="fa-solid fa-floppy-disk"></i> Save All Changes</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript App File -->
+    <script src="app.js"></script>
+</body>
+</html>
