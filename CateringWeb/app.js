@@ -5,70 +5,70 @@
 // --- DEFAULT STATE FROM BUSINESS PROFILE PDF ---
 const DEFAULT_MENU = [
     // STARTERS
-    { id: 's1', title: 'Daal Kachori', category: 'starters', veg: 'veg', badge: 'Popular', desc: 'Crispy golden fried pastry stuffed with spiced lentil filling, served with fresh chutneys.' },
-    { id: 's2', title: 'Traditional Samosa', category: 'starters', veg: 'nonveg', badge: 'Classic', desc: 'Handcrafted crisp savory pastry filled with spiced minced chicken & potato mixture.' },
-    { id: 's3', title: 'Crispy Fish Bites', category: 'starters', veg: 'nonveg', badge: 'Chef Special', desc: 'Golden batter-fried fish fillets seasoned with aromatic coastal spices and herbs.' },
-    { id: 's4', title: 'Arabian Puff', category: 'starters', veg: 'nonveg', badge: 'Specialty', desc: 'Layered flaky puff pastry packed with seasoned savory meat and light herbs.' },
-    { id: 's5', title: 'Chicken Wonton', category: 'starters', veg: 'nonveg', badge: '', desc: 'Crispy golden fried wonton skins filled with juicy seasoned chicken minced filling.' },
-    { id: 's6', title: 'Mint & Chicken Roll', category: 'starters', veg: 'nonveg', badge: '', desc: 'Tender chicken and fresh mint rolled in golden fried wraps.' },
-    { id: 's7', title: 'Vegetable Pakora Selection', category: 'starters', veg: 'veg', badge: 'Pure Veg', desc: 'Assorted seasonal vegetables deep-fried in spiced gram flour batter.' },
-    { id: 's8', title: 'Aloo Tikki', category: 'starters', veg: 'veg', badge: 'Pure Veg', desc: 'Pan-fried mashed potato patties seasoned with cumin, coriander, and fresh herbs.' },
-    { id: 's9', title: 'Vegetable Spring Rolls', category: 'starters', veg: 'veg', badge: 'Pure Veg', desc: 'Crispy fried rolls filled with julienned vegetables and light soy seasoning.' },
-    { id: 's10', title: 'Russian Salad', category: 'starters', veg: 'veg', badge: '', desc: 'Creamy cold salad with diced potatoes, peas, carrots, apples, and mayo dressing.' },
-    { id: 's11', title: 'Raita & Chutni Selection', category: 'starters', veg: 'veg', badge: 'Included', desc: 'Includes authentic Asli Chutni and sweet-sour Aaloo Bukhara plum chutney.' },
+    { id: 's1', title: 'Daal Kachori', category: 'starters', veg: 'veg', badge: 'Popular', img: 'images/daal kachori.png', desc: 'Crispy golden fried pastry stuffed with spiced lentil filling, served with fresh chutneys.' },
+    { id: 's2', title: 'Traditional Samosa', category: 'starters', veg: 'nonveg', badge: 'Classic', img: 'images/samosa.png', desc: 'Handcrafted crisp savory pastry filled with spiced minced chicken & potato mixture.' },
+    { id: 's3', title: 'Crispy Fish Bites', category: 'starters', veg: 'nonveg', badge: 'Chef Special', img: 'images/fried fish.png', desc: 'Golden batter-fried fish fillets seasoned with aromatic coastal spices and herbs.' },
+    { id: 's4', title: 'Arabian Puff', category: 'starters', veg: 'nonveg', badge: 'Specialty', img: 'images/arabian puff.png', desc: 'Layered flaky puff pastry packed with seasoned savory meat and light herbs.' },
+    { id: 's5', title: 'Chicken Wonton', category: 'starters', veg: 'nonveg', badge: '', img: 'images/chicken wonton.png', desc: 'Crispy golden fried wonton skins filled with juicy seasoned chicken minced filling.' },
+    { id: 's6', title: 'Mint & Chicken Roll', category: 'starters', veg: 'nonveg', badge: '', img: 'images/mint and chicken roll.png', desc: 'Tender chicken and fresh mint rolled in golden fried wraps.' },
+    { id: 's7', title: 'Vegetable Pakora Selection', category: 'starters', veg: 'veg', badge: 'Pure Veg', img: 'images/vegetable pakora.png', desc: 'Assorted seasonal vegetables deep-fried in spiced gram flour batter.' },
+    { id: 's8', title: 'Aloo Tikki', category: 'starters', veg: 'veg', badge: 'Pure Veg', img: 'images/aloo tikki.png', desc: 'Pan-fried mashed potato patties seasoned with cumin, coriander, and fresh herbs.' },
+    { id: 's9', title: 'Vegetable Spring Rolls', category: 'starters', veg: 'veg', badge: 'Pure Veg', img: 'images/Vegetable Spring Rolls.png', desc: 'Crispy fried rolls filled with julienned vegetables and light soy seasoning.' },
+    { id: 's10', title: 'Russian Salad', category: 'starters', veg: 'veg', badge: '', img: 'images/russian salad.png', desc: 'Creamy cold salad with diced potatoes, peas, carrots, apples, and mayo dressing.' },
+    { id: 's11', title: 'Raita & Chutni Selection', category: 'starters', veg: 'veg', badge: 'Included', img: 'images/chutni and raita.png', desc: 'Includes authentic Asli Chutni and sweet-sour Aaloo Bukhara plum chutney.' },
 
     // MAIN COURSE - KARAI & HANDI
-    { id: 'm1', title: 'Chicken Reshmi Handi', category: 'main', veg: 'nonveg', badge: 'Bestseller', desc: 'Boneless chicken cooked in a silky, rich cream and cashew nut gravy cooked in a clay handi.' },
-    { id: 'm2', title: 'Special BBQ Handi', category: 'main', veg: 'nonveg', badge: 'Chef Special', desc: 'Charcoal-grilled BBQ chicken pieces tossed in a smoky, spiced onion-tomato gravy.' },
-    { id: 'm3', title: 'Desi Chicken Karai', category: 'main', veg: 'nonveg', badge: 'Must Try', desc: 'Authentic wok-cooked chicken simmered with tomatoes, green chilies, and freshly ground spices.' },
-    { id: 'm4', title: 'Mutton Karai', category: 'main', veg: 'nonveg', badge: 'Royal Choice', desc: 'Tender mutton cuts flash-cooked in tomato gravy with ginger juliennes and whole black pepper.' },
-    { id: 'm5', title: 'Kabab Handi', category: 'main', veg: 'nonveg', badge: '', desc: 'Juicy grilled seekh kababs simmered in a rich spiced curry gravy.' },
-    { id: 'm6', title: 'Boneless Chicken Handi', category: 'main', veg: 'nonveg', badge: '', desc: 'Tender boneless chicken cubes cooked in a buttery tomato-cream sauce.' },
-    { id: 'm7', title: 'Paneer Handi', category: 'main', veg: 'veg', badge: 'Pure Veg', desc: 'Fresh cottage cheese cubes cooked in a rich, velvety spiced tomato and cashew gravy.' },
+    { id: 'm1', title: 'Chicken Reshmi Handi', category: 'main', veg: 'nonveg', badge: 'Bestseller', img: 'images/chicken reshmi handi.png', desc: 'Boneless chicken cooked in a silky, rich cream and cashew nut gravy cooked in a clay handi.' },
+    { id: 'm2', title: 'Special BBQ Handi', category: 'main', veg: 'nonveg', badge: 'Chef Special', img: 'images/chicken handi.png', desc: 'Charcoal-grilled BBQ chicken pieces tossed in a smoky, spiced onion-tomato gravy.' },
+    { id: 'm3', title: 'Desi Chicken Karai', category: 'main', veg: 'nonveg', badge: 'Must Try', img: 'images/chicken karahi.png', desc: 'Authentic wok-cooked chicken simmered with tomatoes, green chilies, and freshly ground spices.' },
+    { id: 'm4', title: 'Mutton Karai', category: 'main', veg: 'nonveg', badge: 'Royal Choice', img: 'images/mutton karahi.png', desc: 'Tender mutton cuts flash-cooked in tomato gravy with ginger juliennes and whole black pepper.' },
+    { id: 'm5', title: 'Kabab Handi', category: 'main', veg: 'nonveg', badge: '', img: 'images/handi kabab.png', desc: 'Juicy grilled seekh kababs simmered in a rich spiced curry gravy.' },
+    { id: 'm6', title: 'Boneless Chicken Handi', category: 'main', veg: 'nonveg', badge: '', img: 'images/chicken handi.png', desc: 'Tender boneless chicken cubes cooked in a buttery tomato-cream sauce.' },
+    { id: 'm7', title: 'Paneer Handi', category: 'main', veg: 'veg', badge: 'Pure Veg', img: 'images/chicken reshmi handi.png', desc: 'Fresh cottage cheese cubes cooked in a rich, velvety spiced tomato and cashew gravy.' },
 
     // MAIN COURSE - BIRYANI & RICE
-    { id: 'b1', title: 'Zafrani Chicken Biryani', category: 'main', veg: 'nonveg', badge: 'Signature Dish', desc: 'Long-grain basmati rice layered with marinated chicken, saffron, and aromatic biryani spices.' },
-    { id: 'b2', title: 'Special White Biryani', category: 'main', veg: 'nonveg', badge: 'Delicacy', desc: 'Fragrant white basmati rice cooked with succulent chicken, yogurt, and subtle green spices.' },
-    { id: 'b3', title: 'Royal Beef Biryani', category: 'main', veg: 'nonveg', badge: 'Traditional', desc: 'Rich basmati rice steam-cooked with slow-roasted tender beef chunks and herbs.' },
-    { id: 'b4', title: 'Naili Mutton Biryani', category: 'main', veg: 'nonveg', badge: 'Grand Feast', desc: 'Premium basmati biryani prepared with bone marrow mutton joints and saffron.' },
-    { id: 'b5', title: 'Chicken & Beef Mandi', category: 'main', veg: 'nonveg', badge: 'Arabic Special', desc: 'Authentic smoked Yemeni style rice topped with tender roasted meat cuts and dry fruits.' },
-    { id: 'b6', title: 'Current Pulao / Beef Pulao', category: 'main', veg: 'nonveg', badge: '', desc: 'Fragrant broth-cooked basmati pulao infused with whole spices and tender beef.' },
-    { id: 'b7', title: 'Vegetable Biryani / Pulao', category: 'main', veg: 'veg', badge: 'Pure Veg', desc: 'Aromatic basmati rice cooked with fresh garden vegetables, mint, and spices.' },
+    { id: 'b1', title: 'Zafrani Chicken Biryani', category: 'main', veg: 'nonveg', badge: 'Signature Dish', img: 'images/biryani.jpg', desc: 'Long-grain basmati rice layered with marinated chicken, saffron, and aromatic biryani spices.' },
+    { id: 'b2', title: 'Special White Biryani', category: 'main', veg: 'nonveg', badge: 'Delicacy', img: 'images/biryani.jpg', desc: 'Fragrant white basmati rice cooked with succulent chicken, yogurt, and subtle green spices.' },
+    { id: 'b3', title: 'Royal Beef Biryani', category: 'main', veg: 'nonveg', badge: 'Traditional', img: 'images/biryani.jpg', desc: 'Rich basmati rice steam-cooked with slow-roasted tender beef chunks and herbs.' },
+    { id: 'b4', title: 'Naili Mutton Biryani', category: 'main', veg: 'nonveg', badge: 'Grand Feast', img: 'images/biryani.jpg', desc: 'Premium basmati biryani prepared with bone marrow mutton joints and saffron.' },
+    { id: 'b5', title: 'Chicken & Beef Mandi', category: 'main', veg: 'nonveg', badge: 'Arabic Special', img: 'images/biryani.jpg', desc: 'Authentic smoked Yemeni style rice topped with tender roasted meat cuts and dry fruits.' },
+    { id: 'b6', title: 'Current Pulao / Beef Pulao', category: 'main', veg: 'nonveg', badge: '', img: 'images/biryani.jpg', desc: 'Fragrant broth-cooked basmati pulao infused with whole spices and tender beef.' },
+    { id: 'b7', title: 'Vegetable Biryani / Pulao', category: 'main', veg: 'veg', badge: 'Pure Veg', img: 'images/biryani.jpg', desc: 'Aromatic basmati rice cooked with fresh garden vegetables, mint, and spices.' },
 
     // MAIN COURSE - GRAVIES & TRADITIONAL
-    { id: 'g1', title: 'Special Beef Nihari', category: 'main', veg: 'nonveg', badge: 'Famous', desc: 'Slow-cooked shank beef stew enriched with bone marrow, ginger, and aromatic Nihari spices.' },
-    { id: 'g2', title: 'Shahi Haleem', category: 'main', veg: 'nonveg', badge: 'Classic', desc: 'Slow-simmered blend of grains, lentils, and shredded meat garnished with fried onions & mint.' },
-    { id: 'g3', title: 'Mutton Masala / Rosh', category: 'main', veg: 'nonveg', badge: '', desc: 'Tender mutton cooked in traditional White Rosh style or rich brown gravy.' },
-    { id: 'g4', title: 'Palak Paneer', category: 'main', veg: 'veg', badge: 'Pure Veg', desc: 'Fresh spinach puree cooked with spices and tossed with fried cottage cheese cubes.' },
-    { id: 'g5', title: 'Daal Makhni', category: 'main', veg: 'veg', badge: 'Pure Veg', desc: 'Black lentils slow-cooked overnight with cream, butter, and mild Indian spices.' },
-    { id: 'g6', title: 'Aloo Qeema / Katakat', category: 'main', veg: 'nonveg', badge: '', desc: 'Sizzling minced meat cooked on a flat tawa with potatoes, tomatoes, and green chilies.' },
-    { id: 'g7', title: 'Naan & Roghani Naan Selection', category: 'main', veg: 'veg', badge: 'Breads', desc: 'Fresh clay-oven baked Naan, Roghani sesame naan, Tandoori Roti, Chapati & Parathas.' },
+    { id: 'g1', title: 'Special Beef Nihari', category: 'main', veg: 'nonveg', badge: 'Famous', img: 'images/beef_nihari.jpg', desc: 'Slow-cooked shank beef stew enriched with bone marrow, ginger, and aromatic Nihari spices.' },
+    { id: 'g2', title: 'Shahi Haleem', category: 'main', veg: 'nonveg', badge: 'Classic', img: 'images/shahi_haleem.jpg', desc: 'Slow-simmered blend of grains, lentils, and shredded meat garnished with fried onions & mint.' },
+    { id: 'g3', title: 'Mutton Masala / Rosh', category: 'main', veg: 'nonveg', badge: '', img: 'images/mutton karahi.png', desc: 'Tender mutton cooked in traditional White Rosh style or rich brown gravy.' },
+    { id: 'g4', title: 'Palak Paneer', category: 'main', veg: 'veg', badge: 'Pure Veg', img: 'images/vegetable pakora.png', desc: 'Fresh spinach puree cooked with spices and tossed with fried cottage cheese cubes.' },
+    { id: 'g5', title: 'Daal Makhni', category: 'main', veg: 'veg', badge: 'Pure Veg', img: 'images/shahi_haleem.jpg', desc: 'Black lentils slow-cooked overnight with cream, butter, and mild Indian spices.' },
+    { id: 'g6', title: 'Aloo Qeema / Katakat', category: 'main', veg: 'nonveg', badge: '', img: 'images/chicken karahi.png', desc: 'Sizzling minced meat cooked on a flat tawa with potatoes, tomatoes, and green chilies.' },
+    { id: 'g7', title: 'Naan & Roghani Naan Selection', category: 'main', veg: 'veg', badge: 'Breads', img: 'images/roghani_naan.jpg', desc: 'Fresh clay-oven baked Naan, Roghani sesame naan, Tandoori Roti, Chapati & Parathas.' },
 
     // BBQ & GRILL
-    { id: 'q1', title: 'Koila & Malai Tikka', category: 'bbq', veg: 'nonveg', badge: 'BBQ Special', desc: 'Charcoal-grilled chicken quarters marinated in creamy mallet spices or fiery red marinade.' },
-    { id: 'q2', title: 'Balochi & Bihari Tikka', category: 'bbq', veg: 'nonveg', badge: 'Spicy', desc: 'Char-grilled chicken spiced with authentic Balochi dried herbs or Bihar mustard marinade.' },
-    { id: 'q3', title: 'Chicken Malai Boti', category: 'bbq', veg: 'nonveg', badge: 'Melt-in-Mouth', desc: 'Boneless chicken cubes marinated in green chilies, cream, and cheese grilled over coal.' },
-    { id: 'q4', title: 'Kashmeeri & Labnani Boti', category: 'bbq', veg: 'nonveg', badge: '', desc: 'Tender boneless meat morsels infused with saffron or Lebanese garlic herb marinade.' },
-    { id: 'q5', title: 'Turkish & Reshmi Kabab', category: 'bbq', veg: 'nonveg', badge: 'Customer Favorite', desc: 'Silky minced chicken seekh kababs flavored with Bell peppers, herbs, and light spices.' },
-    { id: 'q6', title: 'Beef Dhaga & Gola Kabab', category: 'bbq', veg: 'nonveg', badge: 'Traditional', desc: 'Ultra-tender beef kababs bound with cotton thread or shaped into juicy round gola balls.' },
-    { id: 'q7', title: 'Cheese & Angara Kabab', category: 'bbq', veg: 'nonveg', badge: 'Hot & Cheesy', desc: 'Spiced seekh kababs stuffed with molten mozzarella cheese or flame-charred Angara style.' },
-    { id: 'q8', title: 'Whole Chargah & BBQ Fish', category: 'bbq', veg: 'nonveg', badge: 'Seafood & Roast', desc: 'Deep-fried marinated whole chicken chargah and charcoal grilled seasoned fish.' },
+    { id: 'q1', title: 'Koila & Malai Tikka', category: 'bbq', veg: 'nonveg', badge: 'BBQ Special', img: 'images/bbq_tikka.jpg', desc: 'Charcoal-grilled chicken quarters marinated in creamy mallet spices or fiery red marinade.' },
+    { id: 'q2', title: 'Balochi & Bihari Tikka', category: 'bbq', veg: 'nonveg', badge: 'Spicy', img: 'images/bbq_tikka.jpg', desc: 'Char-grilled chicken spiced with authentic Balochi dried herbs or Bihar mustard marinade.' },
+    { id: 'q3', title: 'Chicken Malai Boti', category: 'bbq', veg: 'nonveg', badge: 'Melt-in-Mouth', img: 'images/bbq_tikka.jpg', desc: 'Boneless chicken cubes marinated in green chilies, cream, and cheese grilled over coal.' },
+    { id: 'q4', title: 'Kashmeeri & Labnani Boti', category: 'bbq', veg: 'nonveg', badge: '', img: 'images/bbq_tikka.jpg', desc: 'Tender boneless meat morsels infused with saffron or Lebanese garlic herb marinade.' },
+    { id: 'q5', title: 'Turkish & Reshmi Kabab', category: 'bbq', veg: 'nonveg', badge: 'Customer Favorite', img: 'images/seekh_kabab.jpg', desc: 'Silky minced chicken seekh kababs flavored with Bell peppers, herbs, and light spices.' },
+    { id: 'q6', title: 'Beef Dhaga & Gola Kabab', category: 'bbq', veg: 'nonveg', badge: 'Traditional', img: 'images/seekh_kabab.jpg', desc: 'Ultra-tender beef kababs bound with cotton thread or shaped into juicy round gola balls.' },
+    { id: 'q7', title: 'Cheese & Angara Kabab', category: 'bbq', veg: 'nonveg', badge: 'Hot & Cheesy', img: 'images/seekh_kabab.jpg', desc: 'Spiced seekh kababs stuffed with molten mozzarella cheese or flame-charred Angara style.' },
+    { id: 'q8', title: 'Whole Chargah & BBQ Fish', category: 'bbq', veg: 'nonveg', badge: 'Seafood & Roast', img: 'images/fried fish.png', desc: 'Deep-fried marinated whole chicken chargah and charcoal grilled seasoned fish.' },
 
     // CHINESE & CONTINENTAL
-    { id: 'c1', title: 'Vegetable & Chicken Chow Mein', category: 'chinese', veg: 'veg', badge: 'Popular', desc: 'Stir-fried noodles with julienned cabbage, carrots, bell peppers, and savory sauces.' },
-    { id: 'c2', title: 'Singaporean Rice', category: 'chinese', veg: 'nonveg', badge: 'Specialty', desc: 'Layered fried rice, noodles, spicy mayo sauce, and sautéed chicken garlic topping.' },
-    { id: 'c3', title: 'Vegetable Manchurian', category: 'chinese', veg: 'veg', badge: 'Pure Veg', desc: 'Fried vegetable balls tossed in a tangy, spicy Indo-Chinese Manchurian sauce.' },
-    { id: 'c4', title: 'Pasta with Fresh Vegetables', category: 'chinese', veg: 'veg', badge: 'Pure Veg', desc: 'Penne pasta tossed with garden vegetables in a savory garlic herb cream sauce.' },
+    { id: 'c1', title: 'Vegetable & Chicken Chow Mein', category: 'chinese', veg: 'veg', badge: 'Popular', img: 'images/mint and chicken roll.png', desc: 'Stir-fried noodles with julienned cabbage, carrots, bell peppers, and savory sauces.' },
+    { id: 'c2', title: 'Singaporean Rice', category: 'chinese', veg: 'nonveg', badge: 'Specialty', img: 'images/biryani.jpg', desc: 'Layered fried rice, noodles, spicy mayo sauce, and sautéed chicken garlic topping.' },
+    { id: 'c3', title: 'Vegetable Manchurian', category: 'chinese', veg: 'veg', badge: 'Pure Veg', img: 'images/chicken wonton.png', desc: 'Fried vegetable balls tossed in a tangy, spicy Indo-Chinese Manchurian sauce.' },
+    { id: 'c4', title: 'Pasta with Fresh Vegetables', category: 'chinese', veg: 'veg', badge: 'Pure Veg', img: 'images/Vegetable Spring Rolls.png', desc: 'Penne pasta tossed with garden vegetables in a savory garlic herb cream sauce.' },
 
     // DESSERTS & BEVERAGES
-    { id: 'd1', title: 'Special Gajar Halwa', category: 'desserts', veg: 'veg', badge: 'Winter Special', desc: 'Slow-cooked carrot halwa made with fresh red carrots, khoya, pure ghee, and nuts.' },
-    { id: 'd2', title: 'Shahi Rabri Kheer', category: 'desserts', veg: 'veg', badge: 'Traditional', desc: 'Rich rice pudding cooked with thick condensed milk, cardamom, saffron, and silver foil.' },
-    { id: 'd3', title: 'Doodh Dulari', category: 'desserts', veg: 'veg', badge: 'Royal Sweet', desc: 'Creamy milk dessert with mini rasgullas, colorful chamcham sweets, jellies, and nuts.' },
-    { id: 'd4', title: 'Lab E Sheeren', category: 'desserts', veg: 'veg', badge: 'Feast Favorite', desc: 'Rich custard pudding combined with fruit cocktail, vermicelli noodles, and cream.' },
-    { id: 'd5', title: 'Zarda & Special Green Zarda', category: 'desserts', veg: 'veg', badge: '', desc: 'Sweet aromatic basmati rice cooked with raisins, almonds, candied fruits, and khoya.' },
-    { id: 'd6', title: 'Anjeer & Kaju Halwa', category: 'desserts', veg: 'veg', badge: 'Luxury Halwa', desc: 'Rich luxury halwa prepared from ground figs, cashew nuts, and clarified butter.' },
-    { id: 'd7', title: 'Kulfa Delight & Ice Cream', category: 'desserts', veg: 'veg', badge: 'Chilled', desc: 'Traditional rich pistachio kulfa falooda and assorted gourmet ice cream scoops.' },
-    { id: 'd8', title: 'Fresh Lime, Soft Drinks & Green Tea', category: 'desserts', veg: 'veg', badge: 'Beverages', desc: 'Chilled fresh lime soda, assorted carbonated drinks, mineral water & digestif Green Tea.' }
+    { id: 'd1', title: 'Special Gajar Halwa', category: 'desserts', veg: 'veg', badge: 'Winter Special', img: 'images/chutni and raita.png', desc: 'Slow-cooked carrot halwa made with fresh red carrots, khoya, pure ghee, and nuts.' },
+    { id: 'd2', title: 'Shahi Rabri Kheer', category: 'desserts', veg: 'veg', badge: 'Traditional', img: 'images/chicken reshmi handi.png', desc: 'Rich rice pudding cooked with thick condensed milk, cardamom, saffron, and silver foil.' },
+    { id: 'd3', title: 'Doodh Dulari', category: 'desserts', veg: 'veg', badge: 'Royal Sweet', img: 'images/russian salad.png', desc: 'Creamy milk dessert with mini rasgullas, colorful chamcham sweets, jellies, and nuts.' },
+    { id: 'd4', title: 'Lab E Sheeren', category: 'desserts', veg: 'veg', badge: 'Feast Favorite', img: 'images/russian salad.png', desc: 'Rich custard pudding combined with fruit cocktail, vermicelli noodles, and cream.' },
+    { id: 'd5', title: 'Zarda & Special Green Zarda', category: 'desserts', veg: 'veg', badge: '', img: 'images/biryani.jpg', desc: 'Sweet aromatic basmati rice cooked with raisins, almonds, candied fruits, and khoya.' },
+    { id: 'd6', title: 'Anjeer & Kaju Halwa', category: 'desserts', veg: 'veg', badge: 'Luxury Halwa', img: 'images/aloo tikki.png', desc: 'Rich luxury halwa prepared from ground figs, cashew nuts, and clarified butter.' },
+    { id: 'd7', title: 'Kulfa Delight & Ice Cream', category: 'desserts', veg: 'veg', badge: 'Chilled', img: 'images/arabian puff.png', desc: 'Traditional rich pistachio kulfa falooda and assorted gourmet ice cream scoops.' },
+    { id: 'd8', title: 'Fresh Lime, Soft Drinks & Green Tea', category: 'desserts', veg: 'veg', badge: 'Beverages', img: 'images/chutni and raita.png', desc: 'Chilled fresh lime soda, assorted carbonated drinks, mineral water & digestif Green Tea.' }
 ];
 
 const DEFAULT_SERVICES = [
@@ -177,6 +177,15 @@ function loadConfigFromStorage() {
 
             if (!Array.isArray(configState.menu) || configState.menu.length === 0) {
                 configState.menu = DEFAULT_MENU;
+            } else {
+                // Ensure all dishes have images synchronized from DEFAULT_MENU if missing or blank
+                configState.menu = configState.menu.map(d => {
+                    const def = DEFAULT_MENU.find(m => m.id === d.id);
+                    if (def && (!d.img || d.img === '')) {
+                        return { ...d, img: def.img };
+                    }
+                    return d;
+                });
             }
             if (!Array.isArray(configState.services) || configState.services.length === 0) {
                 configState.services = DEFAULT_SERVICES;
